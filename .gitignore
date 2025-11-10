@@ -1,0 +1,17 @@
+# Ignorar dependências do Node
+    /backend/node_modules
+    /frontend/node_modules
+
+# Ignorar arquivos de ambiente (contêm senhas e chaves)
+    .env
+    /backend/.env
+    /frontend/.env.local
+
+# Ignorar logs e arquivos de build
+    npm-debug.log
+    /frontend/dist
+    /frontend/.vite
+
+# Arquivos de sistema operacional
+    .DS_Store
+    Thumbs.db
